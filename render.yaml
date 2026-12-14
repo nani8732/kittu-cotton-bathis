@@ -3,7 +3,7 @@ services:
     name: cotton-wicks-store-api
     runtime: node
     rootDir: backend
-    buildCommand: npm install
+    buildCommand: npm install --omit=dev
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
@@ -14,7 +14,7 @@ services:
       - key: MONGODB_URI
         sync: false
       - key: CLIENT_URL
-        sync: false
+        value: https://kittu-cotton-bathis.netlify.app
       - key: JWT_SECRET
         generateValue: true
       - key: JWT_REFRESH_SECRET
@@ -22,9 +22,7 @@ services:
       - key: FIREBASE_PROJECT_ID
         value: kittu-cotton-bathis
       - key: FIREBASE_CLIENT_EMAIL
-        sync: false
-      - key: FIREBASE_PRIVATE_KEY
-        sync: false
+        value: firebase-adminsdk-fbsvc@kittu-cotton-bathis.iam.gserviceaccount.com
       - key: CLOUDINARY_CLOUD_NAME
         sync: false
       - key: CLOUDINARY_API_KEY
