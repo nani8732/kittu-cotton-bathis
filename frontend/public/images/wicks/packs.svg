@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="24" fill="#FFEDD5"/>
+  <circle cx="200" cy="180" r="116" fill="#FFFFFF" stroke="#EA580C" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="200" cy="180" r="92" fill="#FFEDD5" fill-opacity="0.65"/>
+  <path d="M200 72C200 72 222 102 222 120C222 132.2 212.1 142 200 142C187.9 142 178 132.2 178 120C178 102 200 72 200 72Z" fill="#FF9A37"/>
+  <path d="M200 92C200 92 211 108 211 119C211 125.1 206.1 130 200 130C193.9 130 189 125.1 189 119C189 108 200 92 200 92Z" fill="#FEF08A"/>
+  <ellipse cx="200" cy="198" rx="34" ry="42" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <path d="M200 138C196 154 188 172 188 192C188 206 212 206 212 192C212 172 204 154 200 138Z" fill="#FAF5EE" stroke="#D1D5DB" stroke-width="1.5"/>
+  <ellipse cx="164" cy="208" rx="18" ry="23" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <ellipse cx="236" cy="208" rx="18" ry="23" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <path d="M132 214C132 244 162.4 262 200 262C237.6 262 268 244 268 214H132Z" fill="#EA580C"/>
+  <rect x="172" y="262" width="56" height="10" rx="5" fill="#9A3412"/>
+  <text x="200" y="328" text-anchor="middle" font-family="Georgia, serif" font-size="18.5" font-weight="700" fill="#1F2937">Cotton Wick Packs</text>
+  <text x="200" y="354" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#EA580C">Resealable Value Assortment</text>
+</svg>

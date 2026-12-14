@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 52" fill="none">
+  <rect x="2" y="4" width="44" height="44" rx="12" fill="url(#g)"/>
+  <path d="M24 11C24 11 31 19 31 24.5C31 28.4 27.9 31.5 24 31.5C20.1 31.5 17 28.4 17 24.5C17 19 24 11 24 11Z" fill="#FFF7ED"/>
+  <path d="M24 16.5C24 16.5 27.5 21 27.5 24.5C27.5 26.5 25.9 28.2 24 28.2C22.1 28.2 20.5 26.5 20.5 24.5C20.5 21 24 16.5 24 16.5Z" fill="#FF9A37"/>
+  <path d="M13 33C13 38.5 17.9 42 24 42C30.1 42 35 38.5 35 33H13Z" fill="#FFF7ED"/>
+  <text x="56" y="25" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#1F2937">Cotton Wicks</text>
+  <text x="56" y="41" font-family="sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#EA580C">STORE • PURE SACRED BATTI</text>
+  <defs>
+    <linearGradient id="g" x1="2" y1="4" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7B10"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+</svg>
